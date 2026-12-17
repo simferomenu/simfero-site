@@ -91,9 +91,9 @@ const props = defineProps({
   }
 })
 
-const proteinsAmount = props.product.proteinsAmount.toFixed(1)
-const fatAmount = props.product.fatAmount.toFixed(1)
-const carbohydratesAmount = props.product.carbohydratesAmount.toFixed(1)
+const proteinsAmount = (props.product.proteinsFullAmount ?? 0).toFixed(1)
+const fatAmount = (props.product.fatFullAmount ?? 0).toFixed(1)
+const carbohydratesAmount = (props.product.carbohydratesFullAmount ?? 0).toFixed(1)
 
 const productsStore = useProductsStore()
 const businessStore = useBusinessStore()

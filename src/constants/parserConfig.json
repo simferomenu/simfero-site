@@ -1,8 +1,5 @@
 {
   "propertiesToRemove": [
-    "fatFullAmount",
-    "proteinsFullAmount",
-    "carbohydratesFullAmount",
     "groupId",
     "productCategoryId",
     "type",
